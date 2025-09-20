@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "question": "What type of work environment do you prefer?",
+    "options": [
+      "Working alone in a quiet environment",
+      "Collaborating with a small team",
+      "Leading large teams and projects",
+      "Working with data and numbers"
+    ],
+    "correct_answer": 0,
+    "category": "work_style"
+  },
+  {
+    "id": 2,
+    "question": "Which subject interests you the most?",
+    "options": [
+      "Mathematics and Logic",
+      "Science and Technology",
+      "Literature and Arts",
+      "Business and Economics"
+    ],
+    "correct_answer": 1,
+    "category": "academic_interest"
+  },
+  {
+    "id": 3,
+    "question": "What is your ideal career goal?",
+    "options": [
+      "Becoming a technical expert in my field",
+      "Starting my own business",
+      "Working for a large corporation",
+      "Contributing to research and development"
+    ],
+    "correct_answer": 0,
+    "category": "career_goal"
+  },
+  {
+    "id": 4,
+    "question": "How do you prefer to solve problems?",
+    "options": [
+      "Using analytical and logical thinking",
+      "Brainstorming with others",
+      "Following established procedures",
+      "Experimenting with new approaches"
+    ],
+    "correct_answer": 0,
+    "category": "problem_solving"
+  },
+  {
+    "id": 5,
+    "question": "What motivates you most in your studies?",
+    "options": [
+      "Understanding complex concepts",
+      "Applying knowledge to real-world problems",
+      "Achieving high grades and recognition",
+      "Learning new and innovative ideas"
+    ],
+    "correct_answer": 1,
+    "category": "motivation"
+  },
+  {
+    "id": 6,
+    "question": "Which activity do you enjoy most?",
+    "options": [
+      "Programming and coding",
+      "Designing and creating",
+      "Analyzing data and trends",
+      "Teaching and explaining concepts"
+    ],
+    "correct_answer": 0,
+    "category": "activity_preference"
+  },
+  {
+    "id": 7,
+    "question": "What type of challenges do you find most engaging?",
+    "options": [
+      "Technical and computational problems",
+      "Creative and design challenges",
+      "Strategic and planning problems",
+      "Research and discovery challenges"
+    ],
+    "correct_answer": 0,
+    "category": "challenge_type"
+  }
+]

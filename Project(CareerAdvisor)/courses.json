@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Computer Science Engineering",
+    "duration": "4 years",
+    "type": "Engineering",
+    "description": "Focus on computer programming, software development, algorithms, and computer systems",
+    "career_prospects": "Software Engineer, Data Scientist, System Analyst, Web Developer",
+    "eligibility": "12th with Physics, Chemistry, Mathematics",
+    "top_colleges": ["IIT Delhi", "IIT Bombay", "IIT Madras", "BITS Pilani"]
+  },
+  {
+    "id": 2,
+    "name": "Information Technology",
+    "duration": "4 years",
+    "type": "Engineering",
+    "description": "Focus on information systems, database management, and network administration",
+    "career_prospects": "IT Consultant, Database Administrator, Network Engineer, System Administrator",
+    "eligibility": "12th with Physics, Chemistry, Mathematics",
+    "top_colleges": ["IIT Delhi", "Anna University", "VIT", "SRM"]
+  },
+  {
+    "id": 3,
+    "name": "Electronics and Communication Engineering",
+    "duration": "4 years",
+    "type": "Engineering",
+    "description": "Focus on electronic devices, communication systems, and signal processing",
+    "career_prospects": "Electronics Engineer, Communication Engineer, Embedded Systems Engineer",
+    "eligibility": "12th with Physics, Chemistry, Mathematics",
+    "top_colleges": ["IIT Delhi", "IIT Bombay", "Jadavpur University", "Anna University"]
+  },
+  {
+    "id": 4,
+    "name": "Mechanical Engineering",
+    "duration": "4 years",
+    "type": "Engineering",
+    "description": "Focus on mechanical systems, thermodynamics, and manufacturing processes",
+    "career_prospects": "Mechanical Engineer, Design Engineer, Production Manager, Quality Engineer",
+    "eligibility": "12th with Physics, Chemistry, Mathematics",
+    "top_colleges": ["IIT Delhi", "IIT Bombay", "IIT Madras", "Jadavpur University"]
+  },
+  {
+    "id": 5,
+    "name": "Civil Engineering",
+    "duration": "4 years",
+    "type": "Engineering",
+    "description": "Focus on construction, infrastructure development, and structural design",
+    "career_prospects": "Civil Engineer, Structural Engineer, Project Manager, Construction Manager",
+    "eligibility": "12th with Physics, Chemistry, Mathematics",
+    "top_colleges": ["IIT Delhi", "IIT Bombay", "Anna University", "Jadavpur University"]
+  },
+  {
+    "id": 6,
+    "name": "Data Science",
+    "duration": "4 years",
+    "type": "Science",
+    "description": "Focus on data analysis, machine learning, statistics, and programming",
+    "career_prospects": "Data Scientist, Data Analyst, Machine Learning Engineer, Business Analyst",
+    "eligibility": "12th with Mathematics",
+    "top_colleges": ["IIT Delhi", "IIT Bombay", "Delhi University", "Anna University"]
+  },
+  {
+    "id": 7,
+    "name": "Business Administration",
+    "duration": "3 years",
+    "type": "Management",
+    "description": "Focus on business management, marketing, finance, and operations",
+    "career_prospects": "Business Analyst, Marketing Manager, Financial Analyst, Operations Manager",
+    "eligibility": "12th in any stream",
+    "top_colleges": ["Delhi University", "Jadavpur University", "Anna University", "VIT"]
+  },
+  {
+    "id": 8,
+    "name": "Economics",
+    "duration": "3 years",
+    "type": "Arts",
+    "description": "Focus on economic theory, policy analysis, and quantitative methods",
+    "career_prospects": "Economist, Policy Analyst, Financial Analyst, Research Analyst",
+    "eligibility": "12th in any stream",
+    "top_colleges": ["Delhi University", "Jadavpur University", "Anna University"]
+  },
+  {
+    "id": 9,
+    "name": "Mathematics",
+    "duration": "3 years",
+    "type": "Science",
+    "description": "Focus on mathematical theory, analysis, and applications",
+    "career_prospects": "Mathematician, Statistician, Actuary, Research Scientist",
+    "eligibility": "12th with Mathematics",
+    "top_colleges": ["IIT Delhi", "Delhi University", "Jadavpur University", "Anna University"]
+  },
+  {
+    "id": 10,
+    "name": "Physics",
+    "duration": "3 years",
+    "type": "Science",
+    "description": "Focus on physical laws, quantum mechanics, and experimental physics",
+    "career_prospects": "Physicist, Research Scientist, Professor, Technical Writer",
+    "eligibility": "12th with Physics and Mathematics",
+    "top_colleges": ["IIT Delhi", "Delhi University", "Jadavpur University", "Anna University"]
+  }
+]

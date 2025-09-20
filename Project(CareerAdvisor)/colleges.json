@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Indian Institute of Technology Delhi",
+    "state": "Delhi",
+    "type": "Public",
+    "courses": "Computer Science, Electrical Engineering, Mechanical Engineering, Civil Engineering",
+    "rating": 4.8,
+    "fees": "2.5 Lakhs/year",
+    "location": "New Delhi",
+    "website": "https://www.iitd.ac.in"
+  },
+  {
+    "id": 2,
+    "name": "Indian Institute of Technology Bombay",
+    "state": "Maharashtra",
+    "type": "Public",
+    "courses": "Computer Science, Electrical Engineering, Mechanical Engineering, Chemical Engineering",
+    "rating": 4.9,
+    "fees": "2.5 Lakhs/year",
+    "location": "Mumbai",
+    "website": "https://www.iitb.ac.in"
+  },
+  {
+    "id": 3,
+    "name": "Indian Institute of Technology Madras",
+    "state": "Tamil Nadu",
+    "type": "Public",
+    "courses": "Computer Science, Electrical Engineering, Mechanical Engineering, Aerospace Engineering",
+    "rating": 4.8,
+    "fees": "2.5 Lakhs/year",
+    "location": "Chennai",
+    "website": "https://www.iitm.ac.in"
+  },
+  {
+    "id": 4,
+    "name": "Delhi University",
+    "state": "Delhi",
+    "type": "Public",
+    "courses": "Computer Science, Mathematics, Physics, Chemistry, Economics, English",
+    "rating": 4.2,
+    "fees": "50,000/year",
+    "location": "New Delhi",
+    "website": "https://www.du.ac.in"
+  },
+  {
+    "id": 5,
+    "name": "Jadavpur University",
+    "state": "West Bengal",
+    "type": "Public",
+    "courses": "Computer Science, Electrical Engineering, Mechanical Engineering, Civil Engineering",
+    "rating": 4.3,
+    "fees": "1 Lakh/year",
+    "location": "Kolkata",
+    "website": "https://www.jadavpuruniversity.in"
+  },
+  {
+    "id": 6,
+    "name": "Anna University",
+    "state": "Tamil Nadu",
+    "type": "Public",
+    "courses": "Computer Science, Information Technology, Electronics, Mechanical Engineering",
+    "rating": 4.1,
+    "fees": "1.5 Lakhs/year",
+    "location": "Chennai",
+    "website": "https://www.annauniv.edu"
+  },
+  {
+    "id": 7,
+    "name": "Birla Institute of Technology and Science",
+    "state": "Rajasthan",
+    "type": "Private",
+    "courses": "Computer Science, Electronics, Mechanical Engineering, Chemical Engineering",
+    "rating": 4.4,
+    "fees": "4 Lakhs/year",
+    "location": "Pilani",
+    "website": "https://www.bits-pilani.ac.in"
+  },
+  {
+    "id": 8,
+    "name": "Vellore Institute of Technology",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "courses": "Computer Science, Information Technology, Electronics, Mechanical Engineering",
+    "rating": 4.0,
+    "fees": "3.5 Lakhs/year",
+    "location": "Vellore",
+    "website": "https://www.vit.ac.in"
+  },
+  {
+    "id": 9,
+    "name": "Manipal Institute of Technology",
+    "state": "Karnataka",
+    "type": "Private",
+    "courses": "Computer Science, Electronics, Mechanical Engineering, Civil Engineering",
+    "rating": 4.2,
+    "fees": "4.5 Lakhs/year",
+    "location": "Manipal",
+    "website": "https://www.manipal.edu"
+  },
+  {
+    "id": 10,
+    "name": "SRM Institute of Science and Technology",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "courses": "Computer Science, Information Technology, Electronics, Mechanical Engineering",
+    "rating": 3.9,
+    "fees": "3 Lakhs/year",
+    "location": "Chennai",
+    "website": "https://www.srmist.edu.in"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "name": "Soumya Subhra Datta",
+    "email": "soumyasubhradatta@gmail.com",
+    "password": "pass123",
+    "education_background": "12th Pass",
+    "course_plan": "Engineering in Computer and Data Science ",
+    "created_at": "2025-09-18T11:04:30.948265"
+  }
+]
